@@ -1,4 +1,4 @@
-# Dec-22-2026
+# Dec-21-2026
 
 # Task 1 - Create a list of fruits and print the entire list, the first fruit, and the last fruit.
 fruits = ["apple", "banana", "mango"]

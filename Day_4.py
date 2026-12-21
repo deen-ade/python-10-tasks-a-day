@@ -1,4 +1,4 @@
-# Dec-19-2026
+# Dec-20-2026
 
 # Task 1 - Create a function that prints a greeting message and call it twice.
 def greet():
@@ -133,4 +133,5 @@ def average(a, b, c):
     return (a + b + c) / 3
 
 print(average(10, 20, 30))
-
+print(average(5, 15, 25))
+print(average(1, 2, 3))

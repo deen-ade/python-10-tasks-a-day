@@ -55,13 +55,50 @@ print("Average", average)
 
 # Task 7 - Loop through a list of student dictionaries.
 students = [
-    {"name": "Deen" "age": 20},
-    {"name": "Deen" "age": 19},
-    {"name": "Deen" "age": 22}
+    {"name": "Deen", "age": 20},
+    {"name": "Deen", "age": 19},
+    {"name": "Deen", "age": 22}
 ]
 
 for student in students:
     print(student["name"], "is", student["age"])
 
 
-# Task 8 - 
+# Task 8 - Count how many times each fruit appears.
+fruits = ["apple", "banana", "apple", "orange", "banana", "apple"]
+
+count = {}
+for fruit in fruits:
+    count[fruit] = count.get(fruit, 0) + 1
+
+print(count)
+
+
+# Task 9 - Access value in a nested dictionary.
+user = {
+    "name": "Deen",
+    "address": {
+        "city": "Freetown", "country": "Sierra Leone"
+    }
+}
+
+print(user["name"])
+print(user["address"]["city"])
+print(user["address"]["country"])
+
+
+# Task 10 - Search a phonebook dictionary with function.
+phonebook = {
+    "Deen": "076-111-111",
+    "Ade": "076-222-111",
+    "DeeaAde": "076-333-111"
+}
+
+def find_number(name):
+    if name in phonebook:
+        return phonebook[name]
+    else:
+        return "Contact not found"
+
+print(find_number("Deen"))
+print(find_number("Mary"))

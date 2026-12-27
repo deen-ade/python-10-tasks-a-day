@@ -19,7 +19,7 @@ print(sentence.title())
 print(sentence.capitalize())
 
 
-# Task 3 - strip whitespace from the beginning and end of a string, and replace a specific word in the string with another word.
+# Task 3 - Strip whitespace from the beginning and end of a string, and replace a specific word in the string with another word.
 messy = "    hello world    "
 print(messy)
 print(messy.strip())
@@ -67,11 +67,24 @@ print("abc".isalpha())
 print("abc123".isalnum())
 
 
-#
+# Task 
 email = "   DEEN@GMAIL.COM   "
 clean_email = email.strip().lower()
 
 print(clean_email)
 print(clean_email.endswith("@gmail.com"))
 print(clean_email.split("@"))
+
+
+# Task 10 
+full_name = "   deen ade   "
+clean_name = full_name.strip().title()
+parts = clean_name.split()
+
+print(clean_name)
+print(f"First: {parts[0]}")
+print(f"Last: {parts[1]}")
+print(f"Initials: {parts[0][0]}.{parts[1][0]}.")
+
+
 
